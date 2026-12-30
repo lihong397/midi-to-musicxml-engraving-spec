@@ -1,0 +1,4 @@
+site_name: MIDI to MusicXML 3.1 & Guitar TAB Engraving Specification
+site_description: Deterministic conversion reference between Standard MIDI (Format 0/1), MusicXML 3.1 (score-partwise), compressed .mxl archives, and 6-string Guitar TAB.
+nav:
+  - Specification: index.md
